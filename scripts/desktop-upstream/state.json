@@ -2,12 +2,12 @@
   "sources": {
     "gjgjxweb": {
       "attempt": {
-        "at": "2026-12-12T12:56:29.412464+00:00",
+        "at": "2026-12-13T10:45:26.193990+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-12T12:56:29.412464+00:00",
+        "at": "2026-12-13T10:45:26.193990+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -25,12 +25,12 @@
     },
     "hyperos-unlock": {
       "attempt": {
-        "at": "2026-12-12T12:56:29.412464+00:00",
+        "at": "2026-12-13T10:45:26.193990+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-12T12:56:29.412464+00:00",
+        "at": "2026-12-13T10:45:26.193990+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -212,12 +212,12 @@
     },
     "miunlocktool": {
       "attempt": {
-        "at": "2026-12-12T12:56:29.412464+00:00",
+        "at": "2026-12-13T10:45:26.193990+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-12T12:56:29.412464+00:00",
+        "at": "2026-12-13T10:45:26.193990+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -1725,15 +1725,17 @@
     },
     "mtkclient": {
       "attempt": {
-        "at": "2026-12-12T12:56:29.412464+00:00",
-        "status": "unchanged"
+        "at": "2026-12-13T10:45:26.193990+00:00",
+        "status": "changed"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-12T12:56:29.412464+00:00",
+        "at": "2026-12-13T10:45:26.193990+00:00",
         "incremental": {
           "changes": {
-            "releases": [],
+            "releases": [
+              "298644157"
+            ],
             "tags": []
           },
           "from": "f591dcffa90684ea6e6973c373dd06a8a0a5c640",
@@ -1892,8 +1894,8 @@
                 "heart": 0,
                 "hooray": 0,
                 "laugh": 0,
-                "rocket": 6,
-                "total_count": 52,
+                "rocket": 7,
+                "total_count": 53,
                 "url": "https://api.github.com/repos/bkerler/mtkclient/releases/298644157/reactions"
               },
               "tag_name": "v2.1.4.1",
@@ -1961,12 +1963,12 @@
     },
     "xiaomi-ubl": {
       "attempt": {
-        "at": "2026-12-12T12:56:29.412464+00:00",
+        "at": "2026-12-13T10:45:26.193990+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-12T12:56:29.412464+00:00",
+        "at": "2026-12-13T10:45:26.193990+00:00",
         "incremental": {
           "changes": {
             "releases": [],
