@@ -2,12 +2,12 @@
   "sources": {
     "gjgjxweb": {
       "attempt": {
-        "at": "2026-12-23T03:59:40.319559+00:00",
+        "at": "2026-12-24T04:04:33.865974+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-23T03:59:40.319559+00:00",
+        "at": "2026-12-24T04:04:33.865974+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -25,12 +25,12 @@
     },
     "hyperos-unlock": {
       "attempt": {
-        "at": "2026-12-23T03:59:40.319559+00:00",
+        "at": "2026-12-24T04:04:33.865974+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-23T03:59:40.319559+00:00",
+        "at": "2026-12-24T04:04:33.865974+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -212,16 +212,16 @@
     },
     "miunlocktool": {
       "attempt": {
-        "at": "2026-12-23T03:59:40.319559+00:00",
+        "at": "2026-12-24T04:04:33.865974+00:00",
         "status": "changed"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-23T03:59:40.319559+00:00",
+        "at": "2026-12-24T04:04:33.865974+00:00",
         "incremental": {
           "changes": {
             "releases": [
-              "492052785"
+              "438893119"
             ],
             "tags": []
           },
@@ -1435,7 +1435,7 @@
               "prerelease": false,
               "published_at": "2026-11-09T08:40:02Z",
               "reactions": {
-                "+1": 2,
+                "+1": 3,
                 "-1": 0,
                 "confused": 0,
                 "eyes": 0,
@@ -1443,7 +1443,7 @@
                 "hooray": 0,
                 "laugh": 2,
                 "rocket": 0,
-                "total_count": 4,
+                "total_count": 5,
                 "url": "https://api.github.com/repos/MiForge/MiUnlockTool/releases/438893119/reactions"
               },
               "tag_name": "v1.7.5",
@@ -1793,15 +1793,17 @@
     },
     "mtkclient": {
       "attempt": {
-        "at": "2026-12-23T03:59:40.319559+00:00",
-        "status": "unchanged"
+        "at": "2026-12-24T04:04:33.865974+00:00",
+        "status": "changed"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-23T03:59:40.319559+00:00",
+        "at": "2026-12-24T04:04:33.865974+00:00",
         "incremental": {
           "changes": {
-            "releases": [],
+            "releases": [
+              "298644157"
+            ],
             "tags": []
           },
           "from": "f591dcffa90684ea6e6973c373dd06a8a0a5c640",
@@ -1953,7 +1955,7 @@
               "prerelease": false,
               "published_at": "2026-03-18T19:26:19Z",
               "reactions": {
-                "+1": 49,
+                "+1": 50,
                 "-1": 0,
                 "confused": 0,
                 "eyes": 0,
@@ -1961,7 +1963,7 @@
                 "hooray": 0,
                 "laugh": 0,
                 "rocket": 7,
-                "total_count": 57,
+                "total_count": 58,
                 "url": "https://api.github.com/repos/bkerler/mtkclient/releases/298644157/reactions"
               },
               "tag_name": "v2.1.4.1",
@@ -2029,12 +2031,12 @@
     },
     "xiaomi-ubl": {
       "attempt": {
-        "at": "2026-12-23T03:59:40.319559+00:00",
+        "at": "2026-12-24T04:04:33.865974+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-23T03:59:40.319559+00:00",
+        "at": "2026-12-24T04:04:33.865974+00:00",
         "incremental": {
           "changes": {
             "releases": [],
