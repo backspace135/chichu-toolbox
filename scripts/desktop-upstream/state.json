@@ -2,12 +2,12 @@
   "sources": {
     "gjgjxweb": {
       "attempt": {
-        "at": "2026-12-30T04:06:51.559342+00:00",
+        "at": "2026-12-31T04:18:33.679554+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-30T04:06:51.559342+00:00",
+        "at": "2026-12-31T04:18:33.679554+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -25,12 +25,12 @@
     },
     "hyperos-unlock": {
       "attempt": {
-        "at": "2026-12-30T04:06:51.559342+00:00",
+        "at": "2026-12-31T04:18:33.679554+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-30T04:06:51.559342+00:00",
+        "at": "2026-12-31T04:18:33.679554+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -212,19 +212,294 @@
     },
     "miunlocktool": {
       "attempt": {
-        "at": "2026-12-30T04:06:51.559342+00:00",
-        "status": "unchanged"
+        "at": "2026-12-31T04:18:33.679554+00:00",
+        "status": "changed"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-30T04:06:51.559342+00:00",
+        "at": "2026-12-31T04:18:33.679554+00:00",
         "incremental": {
           "changes": {
             "releases": [],
             "tags": []
           },
+          "comparison": {
+            "ahead_by": 1,
+            "base_commit": {
+              "author": {
+                "avatar_url": "https://avatars.githubusercontent.com/u/127665988?v=4",
+                "events_url": "https://api.github.com/users/offici5l/events{/privacy}",
+                "followers_url": "https://api.github.com/users/offici5l/followers",
+                "following_url": "https://api.github.com/users/offici5l/following{/other_user}",
+                "gists_url": "https://api.github.com/users/offici5l/gists{/gist_id}",
+                "gravatar_id": "",
+                "html_url": "https://github.com/offici5l",
+                "id": 127665988,
+                "login": "offici5l",
+                "node_id": "U_kgDOB5wHRA",
+                "organizations_url": "https://api.github.com/users/offici5l/orgs",
+                "received_events_url": "https://api.github.com/users/offici5l/received_events",
+                "repos_url": "https://api.github.com/users/offici5l/repos",
+                "site_admin": false,
+                "starred_url": "https://api.github.com/users/offici5l/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/offici5l/subscriptions",
+                "type": "User",
+                "url": "https://api.github.com/users/offici5l",
+                "user_view_type": "public"
+              },
+              "comments_url": "https://api.github.com/repos/MiForge/MiUnlockTool/commits/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86/comments",
+              "commit": {
+                "author": {
+                  "date": "2026-12-22T00:21:15Z",
+                  "email": "127665988+offici5l@users.noreply.github.com",
+                  "name": "offici5l"
+                },
+                "comment_count": 0,
+                "committer": {
+                  "date": "2026-12-22T00:21:15Z",
+                  "email": "noreply@github.com",
+                  "name": "GitHub"
+                },
+                "message": "Use migate.secure.send (#233)",
+                "tree": {
+                  "sha": "b8b5382f2520997dc588c02e8091dea6238cfc52",
+                  "url": "https://api.github.com/repos/MiForge/MiUnlockTool/git/trees/b8b5382f2520997dc588c02e8091dea6238cfc52"
+                },
+                "url": "https://api.github.com/repos/MiForge/MiUnlockTool/git/commits/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
+                "verification": {
+                  "payload": "tree b8b5382f2520997dc588c02e8091dea6238cfc52\nparent 43a80a8799030d785c848f397deea00c19ccd062\nauthor offici5l <127665988+offici5l@users.noreply.github.com> 1797898875 +0100\ncommitter GitHub <noreply@github.com> 1797898875 +0100\n\nUse migate.secure.send (#233)",
+                  "reason": "valid",
+                  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrKcJ7CRC1aQ7uu5UhlAAAvxQQADIJSu4OLDA4UZESzJXrm4dH\n4CPrQLmJpVJdeVlf1Cr+lJz6/K2Sqdx97vydRVYp1Ax2malfqOP+yb5SGxiJ+2g9\n5sNdlymsOsBiROaWwZW5hZvDJ00DrhucrlcZ5fmNDd7fxQGlwewa9wtvuO9w8maS\nH1bIkfOHBxINQdLXFNazyck3m++Gaku/jPX9+P0KL2EcYFV0qi+eRNvND76Dr3sL\nVdZi4GHiupkdiLT7xL2Lk6f8TDvFaOYmdSBU8/MdivND3Pm4gRg70kvz4bbrQVLU\nLC4ZXzhKhjnQqkD+qBMbBidDlGk9RDO9p9wnkvvb4rZzDtG6C6vDvaAAm0l6WuKH\nYuPzpllqekBqAb9I1OmYc4DWxoBpyTtNmaCxS77p2duguEuRXkl9AyllCemlud2/\nXRUUb1LtHAJV4XLmZyk7tF6VzYkbsOL4Pey6Zf3EEeXJqc7+K+k4GNPdHk0vjuvW\nL9LbBnP5TwosrF9XNPUoQauFFRkmBd8pgoNhA9Idc8wflkEe2UxYRIXnIzDBKwDQ\n7Y7qcL91SAdHyOjrw82+Ld2CVAHlDiQlNOwcgKOJllDti0YJ03j4Q6fRCqq6M8yy\nssbYVWwhT9VLJrX5T/2B1vK+ECo6GQvy8+RWmqmXmomJ3GpQjI+2bKDkbUvkt1NI\nBYoUobjp0D32YWUhEGAo\n=mtTl\n-----END PGP SIGNATURE-----\n",
+                  "verified": true,
+                  "verified_at": "2026-12-22T00:21:16Z"
+                }
+              },
+              "committer": {
+                "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+                "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+                "followers_url": "https://api.github.com/users/web-flow/followers",
+                "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+                "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+                "gravatar_id": "",
+                "html_url": "https://github.com/web-flow",
+                "id": 19864447,
+                "login": "web-flow",
+                "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+                "organizations_url": "https://api.github.com/users/web-flow/orgs",
+                "received_events_url": "https://api.github.com/users/web-flow/received_events",
+                "repos_url": "https://api.github.com/users/web-flow/repos",
+                "site_admin": false,
+                "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+                "type": "User",
+                "url": "https://api.github.com/users/web-flow",
+                "user_view_type": "public"
+              },
+              "html_url": "https://github.com/MiForge/MiUnlockTool/commit/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
+              "node_id": "C_kwDOLEu-aNoAKDdjZWJkMTM5ZTZmZWYxMzgyMTMxNWRlMGI5ZmJiNWI4ZjFkM2FkODY",
+              "parents": [
+                {
+                  "html_url": "https://github.com/MiForge/MiUnlockTool/commit/43a80a8799030d785c848f397deea00c19ccd062",
+                  "sha": "43a80a8799030d785c848f397deea00c19ccd062",
+                  "url": "https://api.github.com/repos/MiForge/MiUnlockTool/commits/43a80a8799030d785c848f397deea00c19ccd062"
+                }
+              ],
+              "sha": "7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
+              "url": "https://api.github.com/repos/MiForge/MiUnlockTool/commits/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86"
+            },
+            "behind_by": 0,
+            "commits": [
+              {
+                "author": {
+                  "avatar_url": "https://avatars.githubusercontent.com/u/127665988?v=4",
+                  "events_url": "https://api.github.com/users/offici5l/events{/privacy}",
+                  "followers_url": "https://api.github.com/users/offici5l/followers",
+                  "following_url": "https://api.github.com/users/offici5l/following{/other_user}",
+                  "gists_url": "https://api.github.com/users/offici5l/gists{/gist_id}",
+                  "gravatar_id": "",
+                  "html_url": "https://github.com/offici5l",
+                  "id": 127665988,
+                  "login": "offici5l",
+                  "node_id": "U_kgDOB5wHRA",
+                  "organizations_url": "https://api.github.com/users/offici5l/orgs",
+                  "received_events_url": "https://api.github.com/users/offici5l/received_events",
+                  "repos_url": "https://api.github.com/users/offici5l/repos",
+                  "site_admin": false,
+                  "starred_url": "https://api.github.com/users/offici5l/starred{/owner}{/repo}",
+                  "subscriptions_url": "https://api.github.com/users/offici5l/subscriptions",
+                  "type": "User",
+                  "url": "https://api.github.com/users/offici5l",
+                  "user_view_type": "public"
+                },
+                "comments_url": "https://api.github.com/repos/MiForge/MiUnlockTool/commits/9006b1c03aea2e531bf3961156534ef87cfa832b/comments",
+                "commit": {
+                  "author": {
+                    "date": "2026-12-31T01:34:13Z",
+                    "email": "127665988+offici5l@users.noreply.github.com",
+                    "name": "offici5l"
+                  },
+                  "comment_count": 0,
+                  "committer": {
+                    "date": "2026-12-31T01:34:13Z",
+                    "email": "noreply@github.com",
+                    "name": "GitHub"
+                  },
+                  "message": "Delete CONTRIBUTING.md",
+                  "tree": {
+                    "sha": "7f599c0e782183f7fcb3ff20f0fd0bd0b44f813d",
+                    "url": "https://api.github.com/repos/MiForge/MiUnlockTool/git/trees/7f599c0e782183f7fcb3ff20f0fd0bd0b44f813d"
+                  },
+                  "url": "https://api.github.com/repos/MiForge/MiUnlockTool/git/commits/9006b1c03aea2e531bf3961156534ef87cfa832b",
+                  "verification": {
+                    "payload": "tree 7f599c0e782183f7fcb3ff20f0fd0bd0b44f813d\nparent 7cebd139e6fef13821315de0b9fbb5b8f1d3ad86\nauthor offici5l <127665988+offici5l@users.noreply.github.com> 1798680853 +0100\ncommitter GitHub <noreply@github.com> 1798680853 +0100\n\nDelete CONTRIBUTING.md",
+                    "reason": "valid",
+                    "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrNbEVCRC1aQ7uu5UhlAAA7NUQAD+bXvMjW3hPbAXLT5f7KRlj\nF1vQGC6Xs/KhYYooelsfeQ4fZcm8How1xQ7Ca3XE4HEEEhT4buFxgppOk2XpIW93\nmZH/DQbmSeezsYvB/eyhz/3oRdwLiEAmZbb9X23WL0TVWGm4/UXknLCH6lF2Mi/2\no3pBmTpkZXGj99z8Z9KOyyWxeyqQYpF2OuzEjXIYjwYAi3nLNFtG72mkC+5nXGsq\njGxS5FUBr/RK1HDudNT/IfRRBUYk5HimEC1/z19xijukZcPQuQWGAiDxK5tjmQdQ\ne6jWhhEooal6vB+q8d5vxkQ6e2ZVk7n6MT6trluTrCY6rAGixJsE4SSB+pJCuqu9\n8/JwYPHbN/8b71QsUYoZ5DrEgQ1k9DcHRE36Dae0SWfgdpVgVAmD6d7CiV1ypUeP\nvTS/32JcEmVw6YLSmhfkDgyTNshPoC0vZKANxGgoN0OGb3Y1GoGoaZwTBfKT/cEy\nJA8UjlY1sbg/A6vQJKFAlFEB+9u7/V2AvT3DIxT3ZvI/jSYkflZE3df+BLY68acd\nU0tXZoEELlSHYQdgia1LsGGoUqNh3v1n1ZN+z/xx8dSYzYRET+RQByoh+MpBnVkX\nxCpUpD3fWPGOB6vYJ84WnnCTbn4hOBwcpI5zdDS+O/EJTTUUUXdwzfQxtmb7JmVR\nBoWFH+mrGhciUfXKh19J\n=dqYK\n-----END PGP SIGNATURE-----\n",
+                    "verified": true,
+                    "verified_at": "2026-12-31T01:34:13Z"
+                  }
+                },
+                "committer": {
+                  "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+                  "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+                  "followers_url": "https://api.github.com/users/web-flow/followers",
+                  "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+                  "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+                  "gravatar_id": "",
+                  "html_url": "https://github.com/web-flow",
+                  "id": 19864447,
+                  "login": "web-flow",
+                  "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+                  "organizations_url": "https://api.github.com/users/web-flow/orgs",
+                  "received_events_url": "https://api.github.com/users/web-flow/received_events",
+                  "repos_url": "https://api.github.com/users/web-flow/repos",
+                  "site_admin": false,
+                  "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+                  "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+                  "type": "User",
+                  "url": "https://api.github.com/users/web-flow",
+                  "user_view_type": "public"
+                },
+                "html_url": "https://github.com/MiForge/MiUnlockTool/commit/9006b1c03aea2e531bf3961156534ef87cfa832b",
+                "node_id": "C_kwDOLEu-aNoAKDkwMDZiMWMwM2FlYTJlNTMxYmYzOTYxMTU2NTM0ZWY4N2NmYTgzMmI",
+                "parents": [
+                  {
+                    "html_url": "https://github.com/MiForge/MiUnlockTool/commit/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
+                    "sha": "7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
+                    "url": "https://api.github.com/repos/MiForge/MiUnlockTool/commits/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86"
+                  }
+                ],
+                "sha": "9006b1c03aea2e531bf3961156534ef87cfa832b",
+                "url": "https://api.github.com/repos/MiForge/MiUnlockTool/commits/9006b1c03aea2e531bf3961156534ef87cfa832b"
+              }
+            ],
+            "diff_url": "https://github.com/MiForge/MiUnlockTool/compare/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86...9006b1c03aea2e531bf3961156534ef87cfa832b.diff",
+            "files": [
+              {
+                "additions": 0,
+                "blob_url": "https://github.com/MiForge/MiUnlockTool/blob/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86/CONTRIBUTING.md",
+                "changes": 22,
+                "contents_url": "https://api.github.com/repos/MiForge/MiUnlockTool/contents/CONTRIBUTING.md?ref=7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
+                "deletions": 22,
+                "filename": "CONTRIBUTING.md",
+                "patch": "@@ -1,22 +0,0 @@\n-# Contributing\n-\n-All pull requests are welcome, no matter how small — code, documentation, or anything else.\n-\n-## Documentation\n-\n-- ​Write clearly for everyone whether they are technical or not\n-- ​Organize the documentation to avoid distraction\n-\n-## Code\n-\n-- Make sure your changes don't negatively affect other operating systems\n-- Keep the code clean and concise where possible\n-- For large changes, split into separate files to keep things maintainable\n-\n-## Discussing Ideas\n-\n-If you have an idea but are hesitant to work on it, feel free to open an issue or [reach out](mailto:offici5lcontact@proton.me) to discuss it first\n-\n-> [!NOTE]\n-> If your PR isn't merged, it's not a reflection of your work.\n-> It simply means it doesn't align with the vision for this project.",
+                "raw_url": "https://github.com/MiForge/MiUnlockTool/raw/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86/CONTRIBUTING.md",
+                "sha": "f4ed16eda5534059beccd4a0e0d03d63fc14e8f4",
+                "status": "removed"
+              }
+            ],
+            "html_url": "https://github.com/MiForge/MiUnlockTool/compare/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86...9006b1c03aea2e531bf3961156534ef87cfa832b",
+            "merge_base_commit": {
+              "author": {
+                "avatar_url": "https://avatars.githubusercontent.com/u/127665988?v=4",
+                "events_url": "https://api.github.com/users/offici5l/events{/privacy}",
+                "followers_url": "https://api.github.com/users/offici5l/followers",
+                "following_url": "https://api.github.com/users/offici5l/following{/other_user}",
+                "gists_url": "https://api.github.com/users/offici5l/gists{/gist_id}",
+                "gravatar_id": "",
+                "html_url": "https://github.com/offici5l",
+                "id": 127665988,
+                "login": "offici5l",
+                "node_id": "U_kgDOB5wHRA",
+                "organizations_url": "https://api.github.com/users/offici5l/orgs",
+                "received_events_url": "https://api.github.com/users/offici5l/received_events",
+                "repos_url": "https://api.github.com/users/offici5l/repos",
+                "site_admin": false,
+                "starred_url": "https://api.github.com/users/offici5l/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/offici5l/subscriptions",
+                "type": "User",
+                "url": "https://api.github.com/users/offici5l",
+                "user_view_type": "public"
+              },
+              "comments_url": "https://api.github.com/repos/MiForge/MiUnlockTool/commits/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86/comments",
+              "commit": {
+                "author": {
+                  "date": "2026-12-22T00:21:15Z",
+                  "email": "127665988+offici5l@users.noreply.github.com",
+                  "name": "offici5l"
+                },
+                "comment_count": 0,
+                "committer": {
+                  "date": "2026-12-22T00:21:15Z",
+                  "email": "noreply@github.com",
+                  "name": "GitHub"
+                },
+                "message": "Use migate.secure.send (#233)",
+                "tree": {
+                  "sha": "b8b5382f2520997dc588c02e8091dea6238cfc52",
+                  "url": "https://api.github.com/repos/MiForge/MiUnlockTool/git/trees/b8b5382f2520997dc588c02e8091dea6238cfc52"
+                },
+                "url": "https://api.github.com/repos/MiForge/MiUnlockTool/git/commits/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
+                "verification": {
+                  "payload": "tree b8b5382f2520997dc588c02e8091dea6238cfc52\nparent 43a80a8799030d785c848f397deea00c19ccd062\nauthor offici5l <127665988+offici5l@users.noreply.github.com> 1797898875 +0100\ncommitter GitHub <noreply@github.com> 1797898875 +0100\n\nUse migate.secure.send (#233)",
+                  "reason": "valid",
+                  "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrKcJ7CRC1aQ7uu5UhlAAAvxQQADIJSu4OLDA4UZESzJXrm4dH\n4CPrQLmJpVJdeVlf1Cr+lJz6/K2Sqdx97vydRVYp1Ax2malfqOP+yb5SGxiJ+2g9\n5sNdlymsOsBiROaWwZW5hZvDJ00DrhucrlcZ5fmNDd7fxQGlwewa9wtvuO9w8maS\nH1bIkfOHBxINQdLXFNazyck3m++Gaku/jPX9+P0KL2EcYFV0qi+eRNvND76Dr3sL\nVdZi4GHiupkdiLT7xL2Lk6f8TDvFaOYmdSBU8/MdivND3Pm4gRg70kvz4bbrQVLU\nLC4ZXzhKhjnQqkD+qBMbBidDlGk9RDO9p9wnkvvb4rZzDtG6C6vDvaAAm0l6WuKH\nYuPzpllqekBqAb9I1OmYc4DWxoBpyTtNmaCxS77p2duguEuRXkl9AyllCemlud2/\nXRUUb1LtHAJV4XLmZyk7tF6VzYkbsOL4Pey6Zf3EEeXJqc7+K+k4GNPdHk0vjuvW\nL9LbBnP5TwosrF9XNPUoQauFFRkmBd8pgoNhA9Idc8wflkEe2UxYRIXnIzDBKwDQ\n7Y7qcL91SAdHyOjrw82+Ld2CVAHlDiQlNOwcgKOJllDti0YJ03j4Q6fRCqq6M8yy\nssbYVWwhT9VLJrX5T/2B1vK+ECo6GQvy8+RWmqmXmomJ3GpQjI+2bKDkbUvkt1NI\nBYoUobjp0D32YWUhEGAo\n=mtTl\n-----END PGP SIGNATURE-----\n",
+                  "verified": true,
+                  "verified_at": "2026-12-22T00:21:16Z"
+                }
+              },
+              "committer": {
+                "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+                "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+                "followers_url": "https://api.github.com/users/web-flow/followers",
+                "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+                "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+                "gravatar_id": "",
+                "html_url": "https://github.com/web-flow",
+                "id": 19864447,
+                "login": "web-flow",
+                "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+                "organizations_url": "https://api.github.com/users/web-flow/orgs",
+                "received_events_url": "https://api.github.com/users/web-flow/received_events",
+                "repos_url": "https://api.github.com/users/web-flow/repos",
+                "site_admin": false,
+                "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+                "type": "User",
+                "url": "https://api.github.com/users/web-flow",
+                "user_view_type": "public"
+              },
+              "html_url": "https://github.com/MiForge/MiUnlockTool/commit/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
+              "node_id": "C_kwDOLEu-aNoAKDdjZWJkMTM5ZTZmZWYxMzgyMTMxNWRlMGI5ZmJiNWI4ZjFkM2FkODY",
+              "parents": [
+                {
+                  "html_url": "https://github.com/MiForge/MiUnlockTool/commit/43a80a8799030d785c848f397deea00c19ccd062",
+                  "sha": "43a80a8799030d785c848f397deea00c19ccd062",
+                  "url": "https://api.github.com/repos/MiForge/MiUnlockTool/commits/43a80a8799030d785c848f397deea00c19ccd062"
+                }
+              ],
+              "sha": "7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
+              "url": "https://api.github.com/repos/MiForge/MiUnlockTool/commits/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86"
+            },
+            "patch_url": "https://github.com/MiForge/MiUnlockTool/compare/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86...9006b1c03aea2e531bf3961156534ef87cfa832b.patch",
+            "permalink_url": "https://github.com/MiForge/MiUnlockTool/compare/MiForge:7cebd13...MiForge:9006b1c",
+            "status": "ahead",
+            "total_commits": 1,
+            "url": "https://api.github.com/repos/MiForge/MiUnlockTool/compare/7cebd139e6fef13821315de0b9fbb5b8f1d3ad86...9006b1c03aea2e531bf3961156534ef87cfa832b"
+          },
+          "file_list_may_be_truncated": false,
           "from": "7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
-          "to": "7cebd139e6fef13821315de0b9fbb5b8f1d3ad86"
+          "history_rewritten": false,
+          "to": "9006b1c03aea2e531bf3961156534ef87cfa832b"
         },
         "snapshot": {
           "releases": {
@@ -1507,7 +1782,7 @@
               "zipball_url": "https://api.github.com/repos/MiForge/MiUnlockTool/zipball/v1.7.6"
             }
           },
-          "sha": "7cebd139e6fef13821315de0b9fbb5b8f1d3ad86",
+          "sha": "9006b1c03aea2e531bf3961156534ef87cfa832b",
           "tags": {
             "refs/tags/1.5.6": {
               "ref": {
@@ -1791,12 +2066,12 @@
     },
     "mtkclient": {
       "attempt": {
-        "at": "2026-12-30T04:06:51.559342+00:00",
+        "at": "2026-12-31T04:18:33.679554+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-30T04:06:51.559342+00:00",
+        "at": "2026-12-31T04:18:33.679554+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -2027,12 +2302,12 @@
     },
     "xiaomi-ubl": {
       "attempt": {
-        "at": "2026-12-30T04:06:51.559342+00:00",
+        "at": "2026-12-31T04:18:33.679554+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2026-12-30T04:06:51.559342+00:00",
+        "at": "2026-12-31T04:18:33.679554+00:00",
         "incremental": {
           "changes": {
             "releases": [],
