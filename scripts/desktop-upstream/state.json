@@ -2,12 +2,12 @@
   "sources": {
     "gjgjxweb": {
       "attempt": {
-        "at": "2027-01-01T04:37:19.048365+00:00",
+        "at": "2027-01-02T04:01:16.086773+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2027-01-01T04:37:19.048365+00:00",
+        "at": "2027-01-02T04:01:16.086773+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -25,12 +25,12 @@
     },
     "hyperos-unlock": {
       "attempt": {
-        "at": "2027-01-01T04:37:19.048365+00:00",
+        "at": "2027-01-02T04:01:16.086773+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2027-01-01T04:37:19.048365+00:00",
+        "at": "2027-01-02T04:01:16.086773+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -212,12 +212,12 @@
     },
     "miunlocktool": {
       "attempt": {
-        "at": "2027-01-01T04:37:19.048365+00:00",
+        "at": "2027-01-02T04:01:16.086773+00:00",
         "status": "changed"
       },
       "candidate": null,
       "last_success": {
-        "at": "2027-01-01T04:37:19.048365+00:00",
+        "at": "2027-01-02T04:01:16.086773+00:00",
         "incremental": {
           "changes": {
             "releases": [
@@ -1493,11 +1493,11 @@
                 "-1": 0,
                 "confused": 0,
                 "eyes": 0,
-                "heart": 1,
+                "heart": 0,
                 "hooray": 0,
                 "laugh": 0,
                 "rocket": 0,
-                "total_count": 3,
+                "total_count": 2,
                 "url": "https://api.github.com/repos/MiForge/MiUnlockTool/releases/492052785/reactions"
               },
               "tag_name": "v1.7.6",
@@ -1793,12 +1793,12 @@
     },
     "mtkclient": {
       "attempt": {
-        "at": "2027-01-01T04:37:19.048365+00:00",
+        "at": "2027-01-02T04:01:16.086773+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2027-01-01T04:37:19.048365+00:00",
+        "at": "2027-01-02T04:01:16.086773+00:00",
         "incremental": {
           "changes": {
             "releases": [],
@@ -2029,12 +2029,12 @@
     },
     "xiaomi-ubl": {
       "attempt": {
-        "at": "2027-01-01T04:37:19.048365+00:00",
+        "at": "2027-01-02T04:01:16.086773+00:00",
         "status": "unchanged"
       },
       "candidate": null,
       "last_success": {
-        "at": "2027-01-01T04:37:19.048365+00:00",
+        "at": "2027-01-02T04:01:16.086773+00:00",
         "incremental": {
           "changes": {
             "releases": [],
